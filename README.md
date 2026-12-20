@@ -58,6 +58,8 @@ k fill at bar k+1, no lookahead):
 - Full dev window: **+460 USDC** over 10 trades.
 - Rolling 72-bar windows: average **+119 USDC**, worst window **-6 USDC**.
 - Buy-and-hold over the same dev window: **-858 USDC**.
+- Official kit grade-local on the dev window: net PnL **+467.92 USDC**,
+  12 trades, max drawdown 3.41%, guardrails compliant, 0 rejected.
 
 The final score is decided by the 3 days after the deadline, so these dev
 numbers are a sanity check on the strategy shape rather than a promise:
